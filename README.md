@@ -1,6 +1,6 @@
 # WinLtfs
 
-[![License](https://img.shields.io/:license-LGPL%202.1-blue.svg)](https://github.com/rlaphoenix/winltfs/blob/master/LICENSE) ![Platform](https://img.shields.io/badge/platform-Windows%2010%2B%20x64-informational) ![LTO](https://img.shields.io/badge/LTO-5%2B-blue) ![LTFS](https://img.shields.io/badge/LTFS-2.4.0-blue) [![WinFsp](https://img.shields.io/badge/WinFsp-2.1-informational)](https://winfsp.dev)
+[![License](https://img.shields.io/:license-LGPL%202.1-blue.svg)](https://github.com/rlaphoenix/winltfs/blob/master/LICENSE) ![Platform](https://img.shields.io/badge/platform-Windows%2010%2B%20x64-informational) ![LTO](https://img.shields.io/badge/LTO-5%2B-blue) ![LTFS](https://img.shields.io/badge/LTFS-2.4.0-blue) [![WinFsp](https://img.shields.io/badge/WinFsp-2.2-informational)](https://winfsp.dev)
 
 Mount, Format, and Test LTFS tapes on Windows with [WinFsp](https://winfsp.dev).
 
@@ -682,7 +682,7 @@ The per-component license texts for everything bundled into a `dist/` build live
   therefore offered under **LGPL-2.1** as well, so they remain upstreamable.
 - **WinFsp** is GPLv3 with a FLOSS exception, © Bill Zissimopoulos. Its redistributable
   `winfsp-x64.dll` is shipped in `dist/`; the FLOSS exception is what lets the LGPL-2.1 LTFS
-  binaries link the WinFsp FUSE layer. Source: <https://github.com/winfsp/winfsp> (tag `v2.1`).
+  binaries link the WinFsp FUSE layer. Source: <https://github.com/winfsp/winfsp> (tag `v2.2`).
 - The MSYS2-built runtime DLLs bundled in `dist/` carry their own licenses: libxml2 (MIT),
   ICU (Unicode), GNU libiconv (LGPL-2.1), zlib (Zlib), MinGW-w64 winpthreads (MIT/BSD), and
   the GCC runtime `libgcc`/`libstdc++` (GPL-3.0 with the GCC Runtime Library Exception).

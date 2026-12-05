@@ -14,6 +14,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Default config file moved from `C:\ProgramData\HPE\LTFS\ltfs.conf` to `C:\ProgramData\WinLtfs\ltfs.conf`,
   so an installed HPE StoreOpen config (pointing at HPE's plugins) is never picked up by accident.
 
+### Security
+
+- Bundle WinFsp 2026 (2.2.26323) instead of WinFsp 2025 (2.1.25156), fixing driver vulnerabilities
+  CVE-2026-3006 and CVE-2026-7162 among others. The bundled installer now also passes Smart App Control,
+  and mounting on a directory path ending in a backslash no longer crashes.
+
 ## [1.2.0] - 2026-09-25
 
 ### Added

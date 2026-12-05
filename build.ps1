@@ -18,8 +18,8 @@ $IssFile   = Join-Path $Root 'installer.iss'
 
 $WinFsp = @{
     File   = 'winfsp.msi'
-    Url    = 'https://github.com/winfsp/winfsp/releases/download/v2.1/winfsp-2.1.25156.msi'
-    Sha256 = '073A70E00F77423E34BED98B86E600DEF93393BA5822204FAC57A29324DB9F7A'
+    Url    = 'https://github.com/winfsp/winfsp/releases/download/v2.2/winfsp-2.2.26323.msi'
+    Sha256 = '36CE01F9EEDBBE6842B7FB4BEDC79D7D4F71983E8ACEB6877B46A07B331C7E19'
 }
 
 function Step($m) { Write-Host "`n==> $m" -ForegroundColor Cyan }
