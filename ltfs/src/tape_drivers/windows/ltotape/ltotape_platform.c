@@ -181,14 +181,15 @@ int ltotape_scsiexec (ltotape_scsi_io_type *scsi_io)
   if (scsi_io->data_length > 0 && scsi_io->data != NULL) {
     if (((uintptr_t)scsi_io->data & 15) != 0) {
       aligned_buf = _aligned_malloc(scsi_io->data_length, 16);
-      if (aligned_buf != NULL) {
-        if (scsi_io->data_direction == HOST_WRITE) {
-          memcpy(aligned_buf, scsi_io->data, scsi_io->data_length);
-        }
-        sptio.spt.DataBuffer = aligned_buf;
-      } else {
-        sptio.spt.DataBuffer = (PVOID) scsi_io->data;
+      if (aligned_buf == NULL) {
+        ltfsmsg(LTFS_ERR, "10001E", "ltotape_scsiexec: aligned data buffer");
+        scsi_io->actual_data_length = 0;
+        return (-1);
       }
+      if (scsi_io->data_direction == HOST_WRITE) {
+        memcpy(aligned_buf, scsi_io->data, scsi_io->data_length);
+      }
+      sptio.spt.DataBuffer = aligned_buf;
     } else {
       sptio.spt.DataBuffer = (PVOID) scsi_io->data;
     }
