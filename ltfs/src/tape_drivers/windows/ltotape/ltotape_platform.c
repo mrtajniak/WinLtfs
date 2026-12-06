@@ -192,10 +192,6 @@ int ltotape_scsiexec (ltotape_scsi_io_type *scsi_io)
     } else {
       sptio.spt.DataBuffer = (PVOID) scsi_io->data;
     }
-  } else {
-    sptio.spt.DataTransferLength = 0;
-    sptio.spt.DataIn = SCSI_IOCTL_DATA_UNSPECIFIED;
-    sptio.spt.DataBuffer = NULL;
   }
   sptio.spt.SenseInfoOffset = offsetof(SPTTfrType, senseBuffer);
 
