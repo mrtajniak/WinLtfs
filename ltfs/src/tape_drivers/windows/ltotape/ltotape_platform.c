@@ -177,7 +177,6 @@ int ltotape_scsiexec (ltotape_scsi_io_type *scsi_io)
   }
 
   sptio.spt.TimeOutValue    = (scsi_io->timeout_ms / 1000);  /* convert ms to s */
-  if (sptio.spt.TimeOutValue == 0) sptio.spt.TimeOutValue = 10;
   PVOID aligned_buf = NULL;
   if (scsi_io->data_length > 0 && scsi_io->data != NULL) {
     if (((uintptr_t)scsi_io->data & 15) != 0) {
